@@ -1,13 +1,17 @@
 {
-  "name": "my-v0-project",
-  "version": "0.1.0",
+  "name": "altroway-job-platform",
+  "version": "1.0.0",
+  "description": "A modern, full-stack job platform built with Next.js, Supabase, and TypeScript",
   "private": true,
   "scripts": {
     "build": "next build",
     "dev": "next dev",
     "lint": "next lint",
     "start": "next start",
-    "export": "next build && next export"
+    "export": "next build && next export",
+    "type-check": "tsc --noEmit",
+    "build:netlify": "npm run build",
+    "deploy:preview": "npm run build && npm run type-check"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
@@ -45,10 +49,12 @@
     "clsx": "^2.1.1",
     "cmdk": "latest",
     "date-fns": "4.1.0",
+    "dotenv": "^17.2.2",
     "embla-carousel-react": "latest",
     "groq-sdk": "^0.30.0",
     "input-otp": "latest",
     "lucide-react": "^0.454.0",
+    "magic-ui": "^0.1.0",
     "next": "15.2.4",
     "next-themes": "latest",
     "react": "^19",
